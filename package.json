@@ -1,0 +1,22 @@
+{
+  "name": "gdprcalc-edpb-mcp",
+  "version": "1.0.0",
+  "description": "GDPRCalc EDPB 04/2022 GDPR Fine Calculator, Art. 33 Breach Triage & DPO MCP Server (Toxic Dreams / DynoNode)",
+  "type": "module",
+  "bin": {
+    "gdprcalc-mcp": "index.mjs"
+  },
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "license": "MIT",
+  "author": "Toxic Dreams (d/b/a DynoNode)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toxicdreamsnederland/gdprcalc-edpb-mcp.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
